@@ -1,0 +1,29 @@
+{
+  "name": "دليل أكواد سويفت — مصر",
+  "short_name": "سويفت",
+  "description": "دليل أكواد سويفت للبنوك والجهات المالية العاملة في مصر — 45 جهة، ابحث باسم البنك أو بالكود، مع شعار كل جهة.",
+  "start_url": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#f9fafb",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "og-image.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
