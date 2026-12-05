@@ -1,5 +1,5 @@
-/* دليل أكواد SWIFT — lightweight PWA (v1.2.2): network-first for the page, cache-first for icons. No update banner: online visitors always get the fresh page; the cache is only an offline fallback. */
-const CACHE = 'swift-v1.2.2';
+/* دليل أكواد SWIFT مصر — lightweight PWA (v1.2.3): network-first for the page, cache-first for icons. No update banner: online visitors always get the fresh page; the cache is only an offline fallback. */
+const CACHE = 'swift-v1.2.3';
 const CORE = ['index.html', 'og-image.png', 'icon-192.png', 'icon-maskable-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE))); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k))))); });
